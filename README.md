@@ -118,6 +118,12 @@ playwright.config.ts
 
 ---
 
+## Trade-offs & Next Steps
+
+See [`TRADEOFFS.md`](./TRADEOFFS.md) for design decisions made during the assignment and what I would tackle with more time.
+
+---
+
 ## Known Bugs
 
 See [`BUGS.md`](./BUGS.md) for full reproduction steps.
