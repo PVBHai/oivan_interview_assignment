@@ -1,0 +1,10 @@
+node_modules/
+report/
+test-results/
+playwright/.auth/*.json
+.env
+*.zip
+.DS_Store
+
+.playwright-mcp/
+playwright/.auth/
